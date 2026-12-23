@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "content-service": {
+      "command": "python3",
+      "args": ["./scripts/mcp_server.py"],
+      "env": {
+        "REQUEST_ID": "cb6b8b9d-f967-4adb-9921-7b555deceed9",
+        "EXAMPLE_KEY": "<your-key-here>",
+        "DATABASE_URL": "postgres://app_svc_dae549c5:HECnontsjBlOBzHZ4ZHXy1g5dZyQKkGr@db.axolotll.com:5432/app"
+      }
+    }
+  }
+}

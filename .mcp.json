@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "album-tidy-tools": {
+      "command": "node",
+      "args": [
+        "./tools/mcp-server.js"
+      ],
+      "env": {
+        "ALBUM_TIDY_TOKEN": "${ALBUM_TIDY_TOKEN}"
+      }
+    }
+  }
+}
